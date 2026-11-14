@@ -678,55 +678,55 @@
       "titre": "Jésus, le Prince glorieux",
       "strophes": [
         {
-          "type": "strophe",
+          "type": "refrain",
           "lignes": [
-            "Que tous genoux fléchissent,",
-            "Que toutes langues confessent"
+            "Oui, levons tous nos mains vers Lui",
+            "Et contemplons sa magnificence"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Jésus, le Prince glorieux"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Oui, acclamons le Roi des rois",
+            "Car tout pouvoir lui a été donné"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Jésus, le Prince glorieux."
           ]
         },
         {
           "type": "strophe",
           "lignes": [
-            "Que Jésus-Christ est Seigneur."
+            "Que tous les genoux fléchissent",
+            "Que toutes les langues confessent"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Que Jésus est Seigneur"
           ]
         },
         {
           "type": "strophe",
           "lignes": [
             "Que les nations proclament",
-            "La gloire de notre Seigneur,"
+            "La gloire de notre Seigneur"
           ]
         },
         {
           "type": "strophe",
           "lignes": [
             "Car il est digne de gloire."
-          ]
-        },
-        {
-          "type": "refrain",
-          "lignes": [
-            "Oui, levons tous nos mains vers lui",
-            "Et contemplons sa magnificence,"
-          ]
-        },
-        {
-          "type": "refrain",
-          "lignes": [
-            "Jésus, le Prince glorieux."
-          ]
-        },
-        {
-          "type": "refrain",
-          "lignes": [
-            "Oui, acclamons le Roi des rois,",
-            "Car tout pouvoir lui a été donné,"
-          ]
-        },
-        {
-          "type": "refrain",
-          "lignes": [
-            "Jésus, le Prince glorieux."
           ]
         }
       ]
@@ -2298,6 +2298,338 @@
           "type": "refrain",
           "lignes": [
             "Je me repose, j'accélère."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "40",
+      "titre": "Hosanna au plus haut des cieux",
+      "strophes": [
+        {
+          "type": "refrain",
+          "lignes": [
+            "Hosanna au plus haut des cieux",
+            "Que notre Roi soit glorifié"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Oh ! Hosanna !"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Jésus, nous t'élevons plus haut",
+            "Plus haut, nous t'élevons plus haut."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "41",
+      "titre": "Adonaï, le Dieu créateur",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Nos mains sont levées, nous voulons t'élever,",
+            "T'adorer et te célébrer, Adonaï."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Tu es Père de tous ceux qui ont le Fils en eux,",
+            "Tu es Dieu, tu remplis les cieux, Adonaï."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Adonaï, le Dieu créateur",
+            "L'univers est dans ta main, Seigneur"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Éternel est ton nom, Adonaï",
+            "Éternel est ton nom, Adonaï."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "42",
+      "titre": "Tu es Saint, tu es Roi",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Nous élevons nos mains vers toi,",
+            "Nous élevons nos mains vers toi,"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Nous élevons nos mains,",
+            "Nous élevons nos mains,"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Nous élevons nos mains vers toi."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Tu es Saint, Saint,",
+            "Tu es Saint, Saint,"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Tu es Dieu,",
+            "Tu es Dieu,"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Tu es Roi.",
+            "Tu es Roi."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "43",
+      "titre": "Émerveillé en ta présence",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Émerveillé en ta présence",
+            "Rien ne t'est impossible"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Émerveillé en ta présence",
+            "Ta joie me remplit d'espérance."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Il n'y a personne comme toi, Jésus,",
+            "Personne n'est comme toi"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Sur toute la terre."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Tu fais de grandes choses",
+            "Tes œuvres sont glorieuses"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Toi, le Dieu fidèle",
+            "Puissant est ton nom."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Alléluia,",
+            "Alléluia,"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Puissant est ton nom.",
+            "Puissant est ton nom."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "44",
+      "titre": "Prends les rênes",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Tu es là, tu es ici,",
+            "Prends les rênes, oui, je m'incline"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Tu es là, tu es ici,",
+            "Prends les rênes, oui, je m'incline."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Prends les rênes maintenant,",
+            "Prends les rênes maintenant."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "45",
+      "titre": "Ta présence est précieuse pour moi",
+      "strophes": [
+        {
+          "type": "refrain",
+          "lignes": [
+            "Ô Jésus, oh !",
+            "Ô Jésus, oh !"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Ta présence est précieuse pour moi."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Qui est comme toi sur toute la terre ?",
+            "Beauté infinie et incomparable"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Rien dans ce monde ne peut me satisfaire",
+            "Jésus, tu es la source intarissable."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Ta présence est précieuse pour moi."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "46",
+      "titre": "Jésus, prends ta place",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Mains levées, cœur ouvert, grand comme le ciel",
+            "Nous t'élevons plus haut,"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Nous t'élevons plus haut."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Jésus, nous t'élevons."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Que tous les autres noms disparaissent",
+            "Jusqu'à ce qu'il n'y ait que toi."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Jésus, prends ta place."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "47",
+      "titre": "C'est auprès de Dieu",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "C'est auprès de Dieu",
+            "Que je veux me tenir."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Il est mon Seigneur, mon Roi.",
+            "C'est auprès de Dieu"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Que je peux ressentir",
+            "Tout l'amour qu'il a pour moi."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "C'est auprès de Dieu",
+            "Que je voudrais grandir,"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Entendre le son de sa voix."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Je viens, je viens devant le trône,",
+            "Par ta grâce, je me tiens en ta présence."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Je lève les yeux vers le lieu saint,",
+            "Pour contempler ta face,"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Je veux rester près de toi."
           ]
         }
       ]
