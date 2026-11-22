@@ -1323,7 +1323,7 @@
         {
           "type": "strophe",
           "lignes": [
-            "Moi, je le louerai encore."
+            "Je le louerai encore, moi !"
           ]
         },
         {
@@ -2630,6 +2630,526 @@
           "type": "refrain",
           "lignes": [
             "Je veux rester près de toi."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "48",
+      "titre": "Dieu tout-puissant",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Dieu tout-puissant,",
+            "Quand mon cœur considère"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Tout l'univers créé par ton pouvoir,",
+            "Le ciel d'azur, les éclairs, le tonnerre,"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Le clair matin ou les ombres du soir,"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "De tout mon être alors s'élève un chant :",
+            "Dieu tout-puissant, que tu es grand !"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "De tout mon être alors s'élève un chant :",
+            "Dieu tout-puissant, que tu es grand !"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Mais quand je songe au sublime mystère",
+            "Qu'un Dieu si grand a pu penser à moi,"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Que son cher Fils est devenu mon frère",
+            "Et que je suis l'héritier du grand Roi,"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Alors mon cœur veut dire à lui le jour",
+            "Que tu es bon, ô Dieu d'amour."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Alors mon cœur redit la nuit, le jour",
+            "Que tu es bon, ô Dieu d'amour."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Quand mon Sauveur, éclatant de lumière,",
+            "Se lèvera de son trône éternel,"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Et que, laissant les douleurs de la terre,",
+            "Je pourrai voir les splendeurs de son ciel,"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Je redirai à son divin séjour :",
+            "Rien n'est plus grand que ton amour."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Je redirai dans son divin séjour :",
+            "Rien n'est plus grand que ton amour."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Rien n'est plus grand que ton amour."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "49",
+      "titre": "Célébrez Jésus !",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Célébrez sa victoire",
+            "Et la joie de son règne."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Célébrez, célébrez !"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Célébrez dans l'espoir",
+            "Que sa gloire nous revienne."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Célébrez, célébrez !"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Célébrez, yeah ! (3 fois)",
+            "Célébrez, célébrez Jésus !"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Célébrez son Esprit,",
+            "Exaltez sa présence."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Célébrez, célébrez !"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Célébrez aujourd'hui",
+            "Notre sainte espérance."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Célébrez, célébrez !"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Tant que tout en moi chante et loue son saint nom."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Célébrez !",
+            "Célébrez Jésus !"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "50",
+      "titre": "Combien Dieu est grand",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Le Roi dans sa beauté,",
+            "Revêtu de majesté,"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "La terre est dans la joie,",
+            "La terre est dans la joie."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Sa gloire resplendit,",
+            "L'obscurité s'enfuit"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Au son de sa voix,",
+            "Au son de sa voix."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Combien Dieu est grand !",
+            "Chantons-le : combien Dieu est grand !"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Tous verront combien,",
+            "Combien Dieu est grand !"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Son nom est tout-puissant,",
+            "Digne de louange."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Je chanterai combien Dieu est grand."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "51",
+      "titre": "C'est si bon de louer son nom",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "C'est si bon de louer son nom,",
+            "De chanter des louanges,"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Gloire à son saint nom,",
+            "De proclamer sa fidélité"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Chaque jour, infiniment."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "La, la, la, la, la, la..."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "52",
+      "titre": "Tu es digne",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Tu es digne de recevoir notre action de grâce."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Jésus, tu es digne."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Eeeeeeeh !",
+            "Digne !"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Alléluia !",
+            "Digne !"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "De recevoir notre action de grâce."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "53",
+      "titre": "Digne es-tu, Agneau de Dieu",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Dieu de gloire,",
+            "Je t'adore."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Ton nom s'élève en majesté.",
+            "De mes lèvres, je célèbre"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Ta victoire, ton règne, ton autorité."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Digne es-tu, Agneau de Dieu !",
+            "L'univers entier proclame la puissance de ton nom."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Digne es-tu, Agneau de Dieu !",
+            "Tous les anges ensemble acclament la beauté de ton saint nom."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "54",
+      "titre": "Mafa o",
+      "strophes": [
+        {
+          "type": "refrain",
+          "lignes": [
+            "Mafa o, mafa o, mafa o,",
+            "Enuke mawu le dya won nami, mafao."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Mafa o dé, mafa o dé, mafa o,",
+            "Enuke mawu le dya won nami, mafaoooooo."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Mafa o, mafa o, mafa o,",
+            "Enuke mawu le dya won nami, mafao."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "The way you bless me, nobody can do it.",
+            "The way you love me, nobody can do it."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "The way you protect me, nobody can do it."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Baba God, wo ena mele kpesse de dzi.",
+            "Baba God, wo ena mule kpesse de dzi."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "(Mule kpesse de dzi.)"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Kpesse de dzi, ah, mele kpesse de dzi.",
+            "Kpesse de dzi, ah, mele kpesse de dzi."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Kpesse de dzi, ah, mele kpesse de dzi.",
+            "Kpesse de dzi, ah, mele kpesse de dzi."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "(Mele kpesse de dzi.)"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Kpesse de dzi, ah, mule kpesse de dzi.",
+            "Kpesse de dzi, ah, mele kpesse de dzi."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Kpesse de dzi, ah, mule kpesse de dzi.",
+            "Kpesse de dzi, ah, mele kpesse de dzi."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "55",
+      "titre": "Qui sera contre nous ?",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Tu transformas l'eau en vin,",
+            "Touchas les yeux de ta main."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Nul n'est comme toi,",
+            "Comme toi."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Dans nos ténèbres, tu brilles,",
+            "Tu nous redonnes la vie."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Nul n'est comme toi,",
+            "Comme toi."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Dieu admirable, inébranlable,",
+            "Ton nom surpasse toute puissance."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Dieu de miracles, incomparable,",
+            "Ô Dieu, ô Dieu !"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Si notre Dieu est pour nous,",
+            "Qui pourra nous arrêter ?"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Et si Dieu est avec nous,",
+            "Qui sera contre nous ?"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Si notre Dieu est pour nous,",
+            "Qui pourra nous arrêter ?"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Et si Dieu est avec nous,",
+            "Qui sera contre nous ?"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Qui sera contre nous ?"
           ]
         }
       ]
