@@ -3153,6 +3153,391 @@
           ]
         }
       ]
+    },
+    {
+      "numero": "56",
+      "titre": "Tu es saint",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Toutes les générations devant Lui se prosternent,",
+            "Entonnent ensemble un cantique à l'Agneau."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Ceux qui nous ont précédés et ceux qui nous suivront,",
+            "Entonnent ce cantique à l'Agneau."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Et Ton Nom est le plus grand,",
+            "Ton Nom est tout-puissant,"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Ton Nom est au-dessus de tout."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Puissance, autorité, royaume et dignité,",
+            "Ton Nom est au-dessus de tout."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Que les cieux acclament : Tu es Saint,",
+            "L'univers proclame que Tu es Saint,"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Tu es glorifié, Dieu très Saint,",
+            "À jamais Tu es Saint."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Tout Ton peuple crie : Tu es Saint,",
+            "Toi, le Roi des rois, Tu es Saint,"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Dieu d'éternité, Tu es Saint,",
+            "À jamais Tu es Saint."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "57",
+      "titre": "Adorons Yeshoua",
+      "strophes": [
+        {
+          "type": "refrain",
+          "lignes": [
+            "Adorons Yeshoua,",
+            "Adorons Yeshoua, Yeshoua."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Adorons Yeshoua,",
+            "Adorons Yeshoua, Yeshoua."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "58",
+      "titre": "Tu es digne",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Tu es digne de prendre le livre et d'en ouvrir les sceaux,",
+            "Car Tu as été immolé, et Tu as racheté pour Dieu par Ton sang"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Des hommes de toutes tribus, de toutes langues,",
+            "De tout peuple, de toute nation."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Tu es digne, notre Seigneur,",
+            "Tu es digne de recevoir la louange,"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Tu es digne de recevoir la puissance,",
+            "Tu es digne de recevoir l'honneur et la gloire."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Tu es digne, notre Seigneur."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Saint, Saint, Saint, Saint, Saint, Saint est le Seigneur,",
+            "Saint, Saint, Saint est le Seigneur,"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Saint, Saint, Saint est le Seigneur,",
+            "Celui qui est, et qui était, et qui vient."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "59",
+      "titre": "Yeshoua, mon Bien-aimé",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Yeshoua,",
+            "Yeshoua !"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Mon Bien-Aimé",
+            "Est le plus beau,"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Parmi des milliers,",
+            "Parmi des milliers."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "À Toi le pouvoir, la puissance,",
+            "À Toi la gloire à jamais. Amen."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "À Toi le pouvoir,",
+            "La puissance,"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "À Toi la gloire à jamais. Amen."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "60",
+      "titre": "La victoire, c'est Jésus-Christ",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Qui me relève dans mes chutes, c'est Jésus-Christ,",
+            "Qui combat pour moi dans mes luttes, c'est Jésus-Christ."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Jésus a parlé, je veux croire que je puisse lutter pour Sa gloire,",
+            "Car mon bouclier, ma victoire, c'est Jésus-Christ."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "61",
+      "titre": "Le salut est réservé",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Le salut est réservé à tous les enfants de Dieu,",
+            "Le salut est réservé à tous les enfants de Dieu."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Louez, louez, louez,",
+            "Louez, louez, louez, louez."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "62",
+      "titre": "Le feu qui brûle en moi",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Tu me demandes pourquoi j'aime Le louer ?",
+            "Pourquoi je lève les mains ? Juste pour Le magnifier."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Non, tu ne peux pas comprendre ce que Dieu a fait pour moi.",
+            "Si je te l'expliquais, tu verrais qu'Il mérite que je vienne Le louer."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Car je n'étais rien, je n'avais rien,",
+            "Mais Il m'a lavé avec Son sang."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Je ne peux pas me taire,",
+            "Je ne peux pas ignorer tout ce qu'Il a fait pour moi."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Car il y a un feu, un feu qui brûle, qui brûle en moi, en moi pour Dieu.",
+            "Je sens brûler ce feu, ce feu qui brûle, qui brûle en moi, en moi pour Dieu."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Je ne peux pas ignorer ce feu qui brûle, qui brûle en moi, en moi pour Dieu.",
+            "Je sens brûler ce feu, ce feu qui brûle, qui brûle en moi, en moi pour Dieu."
+          ]
+        },
+        {
+          "type": "fin",
+          "lignes": [
+            "Alléluia !"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "63",
+      "titre": "Chantons Ebenezer",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Chantons Ebenezer, la grâce infinie de Dieu.",
+            "Souviens-toi de l'amour de Dieu et bénis le Roi des rois."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Ebenezer, la grâce infinie de Dieu,",
+            "Souviens-toi de l'amour de Dieu et bénis le Roi des rois."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "64",
+      "titre": "Je rappelle à Dieu, Alléluia",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Oh, je rappelle à Dieu, oh, alléluia !"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Celui qui va revoir mon statut, alléluia (2 fois)."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Je n'ai pas dit que c'est mon frère, oh, alléluia !",
+            "Je n'ai pas dit que c'est ma sœur, alléluia !"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Car ils ne peuvent rien changer, oh, oh !"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Mais si je rappelle à Dieu, oh, oh, alléluia (2 fois)."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Celui qui va revoir mon statut."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Yahvé, Tu vas revoir mon statut !"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Il a revu celui de Jésus",
+            "Après trois jours dans le tombeau."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Il a revu celui de Lazare",
+            "Après quatre jours dans le tombeau."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Il a revu celui de Sara",
+            "Après des années de stérilité,"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "En lui donnant Isaac, oh, oh !"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Mais si je rappelle à Dieu, alléluia !"
+          ]
+        }
+      ]
     }
   ]
 }
