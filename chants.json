@@ -3538,6 +3538,334 @@
           ]
         }
       ]
+    },
+    {
+      "numero": "65",
+      "titre": "Tu es là, présent en ce lieu",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Tu es là, présent en ce lieu,",
+            "Moi, je T'adore, moi, je T'adore."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Tu es là, agissant parmi nous,",
+            "Moi, je T'adore, moi, je T'adore."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Tu es là, Tu touches chaque cœur,",
+            "Moi, je T'adore, moi, je T'adore."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Tu es là, Tu guéris chaque cœur,",
+            "Moi, je T'adore, moi, je T'adore."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Tu frayes un chemin, opères des miracles,",
+            "Tu tiens Tes promesses, lumière dans les ténèbres."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Mon Dieu, c'est ce que Tu es."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "66",
+      "titre": "Ta présence me fait du bien",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Ta présence me fait du bien,",
+            "Ton Esprit est là."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Ta présence me fait du bien,",
+            "Ton Esprit est là."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Mon âme soupire après Toi,",
+            "Car Tu es l'Éternel."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "67",
+      "titre": "J'aime Ta présence",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "J'aime Ta présence,",
+            "Jésus, mon Roi."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "J'aime Ta présence,",
+            "Elle me rassure."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Prends-moi dans Tes bras d'amour,",
+            "Jésus, serre-moi contre Toi."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Prends-moi dans Tes bras d'amour,",
+            "Serre-moi contre Ton cœur."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "J'aime Ta présence."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "J'aime Ta présence, Seigneur,",
+            "Elle me fait du bien, oh !"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "J'aime Ta présence, Papa,",
+            "Elle me rassure."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "68",
+      "titre": "Louez, louez",
+      "strophes": [
+        {
+          "type": "refrain",
+          "lignes": [
+            "Louez, louez, gloire à Jésus,",
+            "Péchés effacés."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Louez, louez, louez,",
+            "Amen, alléluia !"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Louez, Seigneur !"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "69",
+      "titre": "Jéhovah wamapa",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Jésus sé wamapa doré,",
+            "Jéhovah wamapa,"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Mapa doré,",
+            "Mapa doré."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "70",
+      "titre": "Dieu, Il est bon",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Si Tu n'avais pas veillé sur moi,",
+            "Où serais-je, Seigneur ?"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Oh oui, Tu es bon !"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Si Tu n'avais pas veillé sur moi,",
+            "Où serais-je, Seigneur ?"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Oh oui, Tu es bon !"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Alors, tu déclares avec moi",
+            "Qu'Il est bon. On y va !"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Dieu, Il est bon (Il est bon),",
+            "Il est bon (Il est bon)."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Elohim est bon (Il est bon),",
+            "Il est bon (Il est bon)."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "El Shaddaï est bon (Il est bon),",
+            "Il est bon (Il est bon)."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Mon Jésus est bon (Il est bon),",
+            "Il est bon (Il est bon)."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Il est bon !"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Janvier, on y va !",
+            "Janvier,"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Février,",
+            "En marche !"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Ah oui !",
+            "Oh oui, Tu es bon !"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Chante-le : Tu m'as gardé, ooh !"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Tu m'as gardé, gardé, gardé, oh !"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "En avril, mai et juin,",
+            "Tu as pris soin de moi,"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Tu as pris soin de moi,",
+            "Tu m'as couvert de Ta main."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "En juillet, en août,",
+            "Ah !"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Ta grâce m'a localisé,",
+            "Ta grâce m'a localisé."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Septembre, octobre,",
+            "November and December."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Ayayaya, Tu m'as gardé, oh !"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Tu m'as gardé, gardé,",
+            "Gardé, oh ! Mon Papa, Tu es bon !"
+          ]
+        }
+      ]
     }
   ]
 }
