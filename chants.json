@@ -3866,6 +3866,328 @@
           ]
         }
       ]
+    },
+    {
+      "numero": "71",
+      "titre": "La bonté de Dieu",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Je t'aime, Seigneur, ta bonté ne faillit jamais.",
+            "Tous les jours, tu me tiens dans tes mains."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Dès que je me réveille jusqu'à mon coucher,",
+            "Je chanterai la bonté de Dieu."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Toute ma vie, tu as été bon,",
+            "Toute ma vie, tu as été fidèle."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Avec le souffle qui est en moi,",
+            "Je chanterai la bonté de Dieu."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "J'aime ta voix, tu me conduis à travers le feu.",
+            "Dans les nuits noires, tu restes auprès de moi."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Je te connais comme un Père et comme un ami,",
+            "Et j'ai vécu dans la bonté de Dieu."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Toute ma vie, tu as été bon,",
+            "Toute ma vie, tu as été fidèle."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Avec le souffle qui est en moi,",
+            "Je chanterai la bonté de Dieu."
+          ]
+        },
+        {
+          "type": "pont",
+          "lignes": [
+            "Ta bonté court après, court après moi,",
+            "Ta bonté court après, court après moi."
+          ]
+        },
+        {
+          "type": "pont",
+          "lignes": [
+            "Je répands ma vie, je te la confie,",
+            "Oh ! Je te donne tout."
+          ]
+        },
+        {
+          "type": "pont",
+          "lignes": [
+            "Ta bonté court après, court après moi."
+          ]
+        },
+        {
+          "type": "pont",
+          "lignes": [
+            "Ta bonté court après, court après moi,",
+            "Ta bonté court après, court après moi."
+          ]
+        },
+        {
+          "type": "pont",
+          "lignes": [
+            "Je répands ma vie, je te la confie,",
+            "Oh ! Je te donne tout."
+          ]
+        },
+        {
+          "type": "pont",
+          "lignes": [
+            "Ta bonté court après, court après moi."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Toute ma vie, tu as été bon,",
+            "Toute ma vie, tu as été fidèle."
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "Avec le souffle qui est en moi,",
+            "Je chanterai la bonté de Dieu."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "72",
+      "titre": "Et mon âme te loue",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Et mon âme te loue,",
+            "Et mon âme t'adore,"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Et mon âme te loue,",
+            "Car nul n'est comme toi."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "C'est un chant nouveau",
+            "Qui monte dans mon cœur,"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Un cantique d'amour",
+            "Pour mon seul Sauveur."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Il m'a pris de loin,",
+            "Il m'a lavé"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Et m'a racheté,",
+            "Et placé à ses côtés."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Je n'ai plus peur de rien,",
+            "Je ne crains plus rien,"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Car le bon Berger",
+            "Est de mon côté."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Même les ténèbres",
+            "N'ont plus aucun pouvoir sur moi,"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Car la clé de la mort,",
+            "C'est mon Maître qui la tient."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Quand il me tient la main,",
+            "Nous fonçons droit dans l'armée de l'ennemi,"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Et le grand Goliath",
+            "Se retrouve par terre."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Lui seul me suffit,",
+            "Lui seul est tout pour moi."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Quand je ne sais comment dire,",
+            "Je me mets à chanter :"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "L'Éternel est bon,",
+            "L'Éternel est bon,"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "L'Éternel est bon,",
+            "Il est bon pour moi."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Ses bontés divines,",
+            "Son amour parfait,"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Ses empreintes d'en haut",
+            "Font ma différence."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Je ne suis qu'une fille,",
+            "Et lui est mon Papa, Papa, Papa."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Oh ! Regarde bien,",
+            "J'ai les traits du Roi."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Lui seul me suffit,",
+            "Lui seul est tout pour moi."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Quand je ne sais comment dire,",
+            "Je me mets à chanter :"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "L'Éternel est bon,",
+            "L'Éternel est bon,"
+          ]
+        },
+        {
+          "type": "refrain",
+          "lignes": [
+            "L'Éternel est bon,",
+            "Il est bon pour moi."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "73",
+      "titre": "Je louerai l'Éternel de tout mon cœur",
+      "strophes": [
+        {
+          "type": "strophe",
+          "lignes": [
+            "Je louerai l'Éternel de tout mon cœur,",
+            "Je raconterai toutes tes merveilles,"
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Je chanterai ton nom."
+          ]
+        },
+        {
+          "type": "strophe",
+          "lignes": [
+            "Je louerai l'Éternel de tout mon cœur,",
+            "Je ferai de toi le sujet de ma joie."
+          ]
+        },
+        {
+          "type": "fin",
+          "lignes": [
+            "Alléluia !"
+          ]
+        }
+      ]
     }
   ]
 }
